@@ -1,1 +1,2 @@
 This is the wiki for my dotfiles! Here I'll detail my my install process and some useful things I've found along my journey.
+For now I'm mostly just dumping commands and small details on how I've setup my system, but I want to eventually turn it into a one stop place for people who want to learn about ricing.
